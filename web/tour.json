@@ -1,0 +1,296 @@
+[
+  {
+    "name": "Earth at dusk",
+    "tag": "Earth · 1 AU from the Sun",
+    "key": "earth",
+    "start": 0.0,
+    "end": 14.406,
+    "lines": [
+      [
+        1.3,
+        7.054,
+        "At sunset over Pakistan, a question hangs in the air. How far can a human voice travel?",
+        "Pakistan mein sooraj dhal raha hai. Insaan ki awaaz kitni door ja sakti hai?"
+      ],
+      [
+        7.894,
+        13.256,
+        "Somewhere beyond the planets, a greeting in Urdu is still on its way. Let's catch up with it.",
+        "Sayyaron se bhi aage, Urdu mein ek salaam ab tak safar kar raha hai. Chalo us tak pohanchte hain."
+      ]
+    ]
+  },
+  {
+    "name": "Our star",
+    "tag": "The Sun · 1.39 million km across",
+    "key": "sun",
+    "start": 14.406,
+    "end": 29.399,
+    "lines": [
+      [
+        15.556,
+        20.925,
+        "Start with the last light of day. It left the surface of the Sun just over eight minutes ago.",
+        "Din ki aakhri roshni ko dekho. Ye Sooraj ki satah se aath minute pehle nikli thi."
+      ],
+      [
+        21.765,
+        28.249,
+        "Deep inside, hydrogen fuses into helium. Some of that energy lit the page of every book you read by daylight.",
+        "Andar hydrogen mil kar helium banti hai. Usi ki roshni mein tumne din ko kitni kitaabein parhi hain."
+      ]
+    ]
+  },
+  {
+    "name": "Eight worlds",
+    "tag": "Solar System · Orbit model",
+    "key": "solar",
+    "start": 29.399,
+    "end": 46.115,
+    "lines": [
+      [
+        30.549,
+        36.167,
+        "Pull back until Earth is a blue bead on the third orbit. The Sun holds eight planets in its grip.",
+        "Peechhe hato. Teesre madaar mein woh neela nuqta Zameen hai. Sooraj ki kashish aath sayyaron ko thaame hue hai."
+      ],
+      [
+        37.006,
+        44.965,
+        "Watch the inner worlds race ahead. In the time Neptune goes around once, Earth goes around nearly 165 times.",
+        "Andar ke sayyare kitne tez hain. Neptune ka ek chakkar poora ho to Zameen taqreeban 165 chakkar laga chuki hoti hai."
+      ]
+    ]
+  },
+  {
+    "name": "A ring of ice",
+    "tag": "Saturn · Sixth planet",
+    "key": "saturn",
+    "start": 46.115,
+    "end": 60.503,
+    "lines": [
+      [
+        47.415,
+        53.926,
+        "At Saturn, sunlight is about eighty minutes old. It catches the edges of billions of pieces of ice and rock.",
+        "Saturn tak roshni 80 minute mein aati hai. Yahan ye baraf aur chattan ke arbon tukron par parti hai."
+      ],
+      [
+        54.766,
+        59.353,
+        "From here they look like one smooth ring. Every piece is following its own orbit.",
+        "Door se ek hi hamwaar halqa nazar aata hai. Har tukra apne madaar mein ghoom raha hai."
+      ]
+    ]
+  },
+  {
+    "name": "The traveller",
+    "tag": "Voyager 1 · Launched 1977",
+    "key": "probe",
+    "start": 60.503,
+    "end": 78.723,
+    "lines": [
+      [
+        61.603,
+        69.255,
+        "In 1977, we sent Voyager One out past these rings. In 2012, it crossed into interstellar space.",
+        "1977 mein Voyager 1 rawana hua. Saturn ke paas se guzarta hua 2012 mein ye sitaaron ke darmiyan ki fiza mein pohanch gaya."
+      ],
+      [
+        70.095,
+        77.173,
+        "Bolted to its side is a golden record. On it, people say hello in fifty-five languages. One of them is Urdu.",
+        "Is par ek sunheri record lagi hai. Us mein 55 zubaanon mein salaam hai. Un mein se ek Urdu hai."
+      ]
+    ]
+  },
+  {
+    "name": "The long silence",
+    "tag": "Oort Cloud · Hypothetical",
+    "key": "oort",
+    "start": 78.723,
+    "end": 95.496,
+    "lines": [
+      [
+        80.223,
+        86.314,
+        "That voice travels only as fast as the spacecraft. Ahead lies a place we've never seen directly.",
+        "Woh awaaz bhi isi jahaaz ki raftaar se chal rahi hai. Aage ek aisi jagah hai jo humne seedha kabhi nahin dekhi."
+      ],
+      [
+        87.154,
+        93.945,
+        "The Oort Cloud may surround our Sun like a vast shell. A passing star can send an icy comet falling inwards.",
+        "Mumkin hai Oort Cloud Sooraj ko ek khol ki tarah ghere hue ho. Paas se guzarta sitara barfeele dumdaar sitare ko andar bhej sakta hai."
+      ]
+    ]
+  },
+  {
+    "name": "The next sun",
+    "tag": "Proxima Centauri · 4.24 light-years",
+    "key": "prox",
+    "start": 95.496,
+    "end": 113.758,
+    "lines": [
+      [
+        97.146,
+        105.333,
+        "Now imagine sending that greeting by radio. Even at light speed it would take over four years to reach the nearest star beyond our Sun.",
+        "Ab socho ke yehi salaam radio par bhejein. Roshni ki raftaar se bhi Sooraj ke baad sab se qareeb sitare tak chaar saal se zyada lagenge."
+      ],
+      [
+        106.173,
+        112.208,
+        "Proxima Centauri is a faint red dwarf. One of its planets completes a year in just eleven Earth days.",
+        "Proxima Centauri ek chhota laal sitara hai. Iske ek sayyare ka saal Zameen ke sirf 11 din ka hai."
+      ]
+    ]
+  },
+  {
+    "name": "Two points of light",
+    "tag": "Sirius · 8.6 light-years",
+    "key": "sirius",
+    "start": 113.758,
+    "end": 131.673,
+    "lines": [
+      [
+        115.458,
+        121.424,
+        "Look at the brightest star in our night sky. Seen from here, that one point of light splits into two.",
+        "Raat ke sab se roshan sitare ko dekho. Qareeb se woh ek nuqta do sitaaron mein badal jaata hai."
+      ],
+      [
+        122.264,
+        130.124,
+        "Beside brilliant Sirius A is a white dwarf about the size of Earth. It's the exposed core of a star that shed its outer layers.",
+        "Sirius A ke paas Zameen jitna ek safed sitara hai. Ye us sitare ka markaz hai jis ki bahar ki tehain utar gayi hain."
+      ]
+    ]
+  },
+  {
+    "name": "The neighbourhood",
+    "tag": "Local stars · 30 light-years",
+    "key": "near",
+    "start": 131.673,
+    "end": 149.079,
+    "lines": [
+      [
+        133.123,
+        140.523,
+        "From home, all these lights look pinned to the same dark ceiling. Move sideways and the nearest ones slide past the rest.",
+        "Zameen se lagta hai sab sitare ek hi chhat par lage hain. Zara pehlu badlo to qareebi sitare baaqiyon se tez sarakte hain."
+      ],
+      [
+        141.364,
+        147.929,
+        "Astronomers measure that tiny shift as Earth circles the Sun. It gives us a way to measure the distance to a star.",
+        "Zameen ke Sooraj ka chakkar lagane par maahir ye mamooli farq naapte hain. Isi se sitaaron ka faasla milta hai."
+      ]
+    ]
+  },
+  {
+    "name": "Reading the light",
+    "tag": "Stellar colour · Surface temperature",
+    "key": "colour",
+    "start": 149.079,
+    "end": 162.803,
+    "lines": [
+      [
+        150.079,
+        155.789,
+        "You can feel warmth without touching a flame. We can read a star's temperature without ever going there.",
+        "Aag ko chhuye baghair uski garmi mehsoos hoti hai. Isi tarah door se sitare ka darja-e-hararat pata chal sakta hai."
+      ],
+      [
+        156.628,
+        161.653,
+        "Compare orange Arcturus with blue-white Vega. The bluer star has the hotter surface.",
+        "Narangi Arcturus ko neelay safed Vega ke saath dekho. Neelay sitare ki satah zyada garam hai."
+      ]
+    ]
+  },
+  {
+    "name": "A hundred thousand suns",
+    "tag": "HYG 4.1 · 109,401 entries",
+    "key": "cloud",
+    "start": 162.803,
+    "end": 179.251,
+    "lines": [
+      [
+        164.053,
+        170.456,
+        "Every point in this moving map has an address. These are measured positions for more than a hundred thousand stars.",
+        "Is ghoomtay naqshay mein har nuqtay ka ek pata hai. Ye ek lakh se zyada sitaaron ki naapi hui jaghein hain."
+      ],
+      [
+        171.296,
+        177.7,
+        "See how the map thins at the edges? Far away, the faint stars are harder to see. The sky keeps going.",
+        "Kinare par sitare kam lagte hain. Door ke madham sitare dekhna mushkil hai. Aasmaan abhi aage bhi hai."
+      ]
+    ]
+  },
+  {
+    "name": "The Milky Way",
+    "tag": "Galactic disc · Artist’s view",
+    "key": "galaxy",
+    "start": 179.251,
+    "end": 195.983,
+    "lines": [
+      [
+        180.701,
+        187.144,
+        "All those stars fit into one small patch of the Milky Way. Look for the Sun, halfway out along the disc.",
+        "Itne saare sitare Milky Way ke chhote se hissay mein sama jaate hain. Markaz se kinare ke beech apna Sooraj dhoondo."
+      ],
+      [
+        187.984,
+        194.433,
+        "Light could circle Earth seven times in a second. To cross this galaxy, it would need about a hundred thousand years.",
+        "Roshni ek second mein Zameen ke saat chakkar laga sakti hai. Is galaxy ko paar karne mein lagbhag ek lakh saal lagenge."
+      ]
+    ]
+  },
+  {
+    "name": "The way home",
+    "tag": "Sun · Orion Spur",
+    "key": "return",
+    "start": 195.983,
+    "end": 213.913,
+    "lines": [
+      [
+        197.333,
+        204.006,
+        "Follow that small light back. Past the stars we named. Past a machine carrying our voices into the dark.",
+        "Us chhoti si roshni ke peechhe wapas chalo. Un sitaaron ke paas se, aur us jahaaz ke paas se jo hamari awaazein liye ja raha hai."
+      ],
+      [
+        204.846,
+        212.363,
+        "In 1990, Voyager turned its camera around. In the photograph, our entire world was smaller than a single pixel.",
+        "1990 mein Voyager ne camera mor kar dekha. Tasveer mein hamari poori duniya ek pixel se bhi chhoti thi."
+      ]
+    ]
+  },
+  {
+    "name": "One address",
+    "tag": "Earth · Third planet",
+    "key": "home",
+    "start": 213.913,
+    "end": 230.778,
+    "lines": [
+      [
+        216.313,
+        220.797,
+        "Here it is. Every voice on that record came from this one small world.",
+        "Ye rahi Zameen. Us record ki har awaaz isi chhoti si duniya se nikli thi."
+      ],
+      [
+        221.637,
+        226.178,
+        "What did we choose to say in Urdu? A wish for peace, from the people of Earth.",
+        "Humne Urdu mein kya kaha tha? Zameen par rehne walon ki taraf se aman ka ek salaam."
+      ]
+    ]
+  }
+]
