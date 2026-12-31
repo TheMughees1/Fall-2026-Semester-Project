@@ -1,0 +1,10 @@
+Open README.txt for the Roman Urdu step by step guide.
+
+Extract All, then double-click START_SIGHTLINE.bat in the Sightline folder.
+Your full Python runtime is included. Keep the terminal open during use.
+
+Cosmos film + star atlas: START_COSMOS.bat or Beyond-the-Sun.html
+
+Virtual Science Laboratory (8 labs) - START_LABS.bat or Science-Lab.html
+
+Document studio and PDF editor - START_DOCUMENTS.bat
