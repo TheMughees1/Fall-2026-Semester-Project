@@ -1,0 +1,35 @@
+{
+  "name": "sightline-core",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "node build.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource-variable/space-grotesk": "^5.3.1",
+    "@tensorflow/tfjs-tflite": "^0.0.1-alpha.10",
+    "buffer": "^6.0.3",
+    "docx": "^9.5.1",
+    "esbuild": "^0.28.2",
+    "fflate": "^0.8.2",
+    "katex": "^0.16.28",
+    "lucide": "^1.93.0",
+    "mammoth": "^1.10.0",
+    "mupdf": "^1.26.4",
+    "nerdamer": "^1.1.13",
+    "pdf-lib": "^1.17.1",
+    "pptxgenjs": "^4.0.1",
+    "qrcode-generator": "^1.4.4",
+    "tesseract.js": "^6.0.1",
+    "tesseract.js-core": "^6.0.0",
+    "three": "^0.180.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2",
+    "xlsx": "^0.18.5"
+  },
+  "private": true
+}
