@@ -1,0 +1,543 @@
+.studio {
+  --board: #dee6f1;
+  --sbg: #edf3fc;
+  --electric: #355fe7;
+}
+.dark .studio {
+  --board: #071120;
+  --sbg: #19263d;
+  --electric: #8ca7ff;
+}
+.studio [hidden] {
+  display: none !important;
+}
+.studio
+  :is(
+    .st-row,
+    .st-actions,
+    .st-intro,
+    .st-name,
+    .st-pager,
+    .st-pager label,
+    .st-check,
+    .st-palette,
+    .editmodes,
+    .scanViews,
+    .scanPresets,
+    #mix
+  ) {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.st-intro {
+  margin: 14px 0 22px;
+}
+.st-intro i {
+  background: var(--pale);
+  border: 1px solid var(--line);
+  width: 50px;
+  height: 50px;
+  border-radius: 16px;
+  color: var(--brand);
+  flex: none;
+}
+.st-intro h2 {
+  font-size: 23px;
+}
+.st-intro p {
+  font-size: 13px;
+  margin-top: 3px;
+}
+#st-status {
+  padding: 11px 16px;
+  margin-bottom: 14px;
+  border-radius: 12px;
+  color: var(--brand);
+  background: var(--pale);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+#st-status.fail {
+  background: #fff0ea;
+  color: #a42626;
+}
+#st-status:empty {
+  display: none;
+}
+.studio .drop {
+  min-height: 210px;
+  border: 1.7px dashed color-mix(in srgb, var(--purple) 44%, var(--line));
+  background: var(--sbg);
+  width: 100%;
+  border-radius: 18px;
+  line-height: 1.5;
+}
+.studio .drop svg {
+  margin-bottom: 6px;
+}
+.studio .drop:hover,
+.studio .drop.drag {
+  background: var(--pale);
+  border-color: var(--brand);
+}
+.studio .drop small {
+  font-size: 12px;
+}
+.st-load,
+.st-columns,
+.st-pair,
+.st-diff,
+.scanLoad {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.studio .st-guide {
+  margin: 0;
+}
+.st-guide > div {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 20px 0;
+}
+.st-guide span {
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-weight: 700;
+}
+.st-guide svg {
+  color: var(--purple);
+}
+.studio summary {
+  color: var(--brand);
+  font-weight: 700;
+  font-size: 13px;
+  padding: 8px 0;
+}
+.st-actions,
+.st-row,
+.editmodes,
+.scanViews,
+.scanPresets {
+  flex-wrap: wrap;
+}
+.st-actions {
+  justify-content: space-between;
+  margin: 15px 0;
+}
+.st-name {
+  min-width: 0;
+  max-width: 52%;
+}
+.st-name b {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.editmodes,
+.st-pad {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  border-radius: 18px;
+  overflow: hidden;
+}
+.studio .editmodes {
+  padding: 8px;
+  margin-bottom: 15px;
+  gap: 4px;
+}
+.editmodes button,
+.scanViews button,
+.scanPresets button {
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex: 1 0 auto;
+  justify-content: center;
+  font-size: 13px;
+  padding: 10px;
+  border-radius: 10px;
+}
+.studio button:not(.btn):hover,
+.studio button[aria-pressed='true'] {
+  background: var(--pale);
+  color: var(--brand);
+}
+.studio button[aria-pressed='true'] {
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--purple) 30%, transparent);
+}
+.st-columns {
+  grid-template-columns: minmax(0, 1fr) 310px;
+  align-items: start;
+}
+.st-pad {
+  min-width: 0;
+}
+.st-pager {
+  padding: 9px 14px;
+}
+.st-pager label,
+.st-pager b {
+  font-size: 13px;
+  white-space: nowrap;
+}
+.st-pager select {
+  width: auto;
+  padding: 6px;
+  min-height: 35px;
+}
+.st-fill {
+  flex: 1;
+}
+.studio .sq {
+  height: 34px;
+  min-height: 34px;
+  width: 34px;
+  border-radius: 10px;
+  padding: 0;
+  flex: none;
+}
+.st-scroll,
+.scanDesk {
+  background-color: var(--board);
+  background-image: radial-gradient(#768fb934 1px, transparent 1px);
+  background-size: 16px 16px;
+  overflow: auto;
+  padding: 21px;
+  max-height: 80vh;
+}
+#st-page {
+  position: relative;
+  margin: 0 auto;
+  box-shadow: 0 8px 28px #17214f26;
+}
+#st-sheet,
+#st-ink {
+  width: 100%;
+  display: block;
+}
+#st-ink {
+  position: absolute;
+  top: 0;
+  left: 0;
+  touch-action: none;
+  cursor: crosshair;
+}
+.st-options.box {
+  padding: 20px;
+}
+.st-options h3 {
+  font-size: 19px;
+}
+.st-options p {
+  font-size: 13px;
+}
+.st-options small {
+  display: block;
+}
+.st-check {
+  font-size: 13px;
+  font-weight: 700;
+}
+.st-check input,
+.studio input[type='range'] {
+  accent-color: var(--electric);
+}
+.st-options input[type='range'] {
+  width: 100%;
+  display: block;
+  margin: 8px 0;
+}
+.st-options input[type='color'] {
+  width: 100%;
+  padding: 3px;
+  height: 36px;
+  cursor: pointer;
+}
+.st-palette {
+  padding-top: 8px;
+}
+.st-palette button {
+  height: 24px;
+  width: 24px;
+  display: block;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+}
+.studio :is(.st-range, #st-sz) {
+  display: block;
+  font-size: 13px;
+  font-weight: 650;
+}
+.st-range span,
+#st-sz span {
+  display: flex;
+  justify-content: space-between;
+}
+.st-range b,
+#st-sz b {
+  color: var(--brand);
+}
+.st-options .btn {
+  min-height: 37px;
+  padding: 8px 10px;
+  font-size: 12px;
+}
+#st-writing > * + * {
+  margin-top: 10px;
+}
+.st-diff {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.st-diff div {
+  font-weight: 750;
+  text-align: center;
+}
+.st-diff canvas {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+}
+.st-pair input,
+.studio input[type='file'] {
+  max-width: 100%;
+}
+.st-row label select {
+  margin-top: 6px;
+}
+.scanLoad {
+  grid-template-columns: 1.4fr 1fr;
+  align-items: center;
+  gap: 32px;
+}
+.scanLoad .btn {
+  display: flex;
+  width: 100%;
+}
+#captureBox {
+  margin: 15px 0;
+  text-align: center;
+  background: #0d1725;
+  border-radius: 18px;
+  padding: 14px;
+}
+#captureBox .st-row {
+  justify-content: center;
+  margin-top: 12px;
+}
+#scanFeed {
+  width: auto;
+  max-width: 100%;
+  max-height: 62vh;
+  border-radius: 10px;
+}
+.scanViews {
+  padding: 9px;
+}
+.scanDesk {
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  padding: 15px;
+  min-height: 355px;
+}
+#scanCut {
+  display: block;
+  max-width: 100%;
+  max-height: 68vh;
+  height: auto;
+  box-shadow: 0 5px 21px #0c122b37;
+}
+#pageList {
+  min-width: 0;
+  flex: 1;
+}
+#mix {
+  justify-content: center;
+  padding: 10px;
+  font-size: 12px;
+  color: var(--muted);
+}
+#wipe {
+  width: 50%;
+}
+.st-more {
+  display: grid;
+  gap: 10px;
+}
+.studio .scanPresets {
+  gap: 3px;
+}
+.scanPresets button {
+  flex: auto;
+  padding: 7px 6px;
+  font-size: 12px;
+  border: 1px solid var(--line);
+}
+#ocrOut {
+  margin-top: 15px;
+}
+@media (min-width: 891px) {
+  .st-options {
+    position: sticky;
+    top: 15px;
+    max-height: 92vh;
+    overflow-y: auto;
+    scrollbar-width: thin;
+  }
+}
+@media (max-width: 890px) {
+  .st-columns,
+  .st-load {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .st-name {
+    max-width: 100%;
+  }
+  .st-guide > div {
+    gap: 13px;
+  }
+  .st-scroll {
+    max-height: 68vh;
+  }
+  .editmodes button {
+    font-size: 12px;
+    padding: 9px 10px;
+  }
+  .scanLoad {
+    gap: 15px;
+  }
+  .st-options .st-range {
+    margin-top: 12px;
+  }
+  .st-options input[type='range'] {
+    min-height: 21px;
+  }
+  .st-diff {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .st-diff div:last-child {
+    grid-column: 1/-1;
+  }
+  .st-diff canvas {
+    max-width: 520px;
+    margin: 8px auto;
+  }
+  .st-actions .btn {
+    padding: 8px 10px;
+  }
+}
+@media (max-width: 620px) {
+  .scanLoad,
+  .st-pair {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .st-guide span {
+    font-size: 12px;
+  }
+  .st-intro {
+    gap: 12px;
+  }
+  .st-intro h2 {
+    font-size: 20px;
+  }
+  .st-intro p {
+    font-size: 12px;
+  }
+  .studio .st-actions,
+  .studio .st-row {
+    gap: 6px;
+  }
+  .studio .btn:not(.sq) {
+    font-size: 12px;
+    padding: 8px 10px;
+  }
+  .studio .st-pager {
+    padding: 7px;
+    gap: 4px;
+  }
+  .studio .st-pager label {
+    gap: 3px;
+  }
+  .studio .st-pager b,
+  .studio .st-pager label {
+    font-size: 11px;
+  }
+  .st-pager .sq {
+    width: 30px;
+    min-height: 33px;
+    height: 33px;
+  }
+  .studio .editmodes {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    padding: 6px;
+  }
+  .editmodes button {
+    flex-direction: column;
+    font-size: 10px;
+    padding: 6px 0;
+    gap: 4px;
+  }
+  .st-scroll {
+    padding: 9px;
+  }
+  .studio .scanViews {
+    gap: 2px;
+  }
+  .scanViews button {
+    font-size: 11px;
+    padding: 8px 3px;
+  }
+  .st-pager select {
+    max-width: 53px;
+  }
+  .st-pager #pageList {
+    max-width: none;
+  }
+  .st-guide > div {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .scanDesk {
+    min-height: 218px;
+  }
+  #st-writing textarea {
+    min-height: 76px;
+  }
+  .studio .st-range {
+    font-size: 13px;
+  }
+  .st-load .box {
+    padding: 16px;
+  }
+  .st-options .st-row .btn {
+    flex: auto;
+  }
+  .st-scroll {
+    max-height: 64vh;
+  }
+  .st-actions > .st-row {
+    width: 100%;
+  }
+  .st-actions > .st-row .btn {
+    flex: auto;
+  }
+  .st-columns {
+    gap: 12px;
+  }
+  #pageCount {
+    font-size: 12px;
+  }
+  #scanCut {
+    max-height: 50vh;
+  }
+}
