@@ -1,0 +1,52 @@
+{
+  "models/hands.task": {
+    "url": "https://storage.googleapis.com/mediapipe-models/gesture_recognizer/gesture_recognizer/float16/1/gesture_recognizer.task",
+    "bytes": 8373440,
+    "sha256": "97952348cf6a6a4915c2ea1496b4b37ebabc50cbbf80571435643c455f2b0482"
+  },
+  "models/objects.tflite": {
+    "url": "https://storage.googleapis.com/mediapipe-models/object_detector/efficientdet_lite0/float16/1/efficientdet_lite0.tflite",
+    "bytes": 7254339,
+    "sha256": "4b59100025bea1235a84c1038879a6cccc9f6c49f5e41144e91e74d99e780993"
+  },
+  "samples/thumb_up.jpg": {
+    "url": "https://storage.googleapis.com/mediapipe-assets/thumb_up.jpg",
+    "bytes": 80388,
+    "sha256": "5d673c081ab13b8a1812269ff57047066f9c33c07db5f4178089e8cb3fdc0291"
+  },
+  "samples/pets.jpg": {
+    "url": "https://storage.googleapis.com/mediapipe-assets/cats_and_dogs.jpg",
+    "bytes": 54472,
+    "sha256": "a2eaa7ad3a1aae4e623dd362a5f737e8a88d122597ecd1a02b3e1444db56df9c"
+  },
+  "samples/victory.jpg": {
+    "url": "https://storage.googleapis.com/mediapipe-assets/victory.jpg",
+    "bytes": 69362,
+    "sha256": "84cb8853e3df614e0cb5c93a25e3e2f38ea5e4f92fd428ee7d867ed3479d5764"
+  },
+  "samples/palm.jpg": {
+    "url": "https://storage.googleapis.com/mediapipe-assets/right_hands.jpg",
+    "bytes": 54887,
+    "sha256": "4b5134daa4cb60465535239535f9f74c2842aba3aa5fd30bf04ef5678f93d87f"
+  },
+  "samples/pointing.jpg": {
+    "url": "https://storage.googleapis.com/mediapipe-assets/pointing_up.jpg",
+    "bytes": 74461,
+    "sha256": "ecf8ca2611d08fa25948a4fc10710af9120e88243a54da6356bacea17ff3e36e"
+  },
+  "samples/fist.jpg": {
+    "url": "https://storage.googleapis.com/mediapipe-assets/fist.jpg",
+    "bytes": 71355,
+    "sha256": "43fa1cabf3f90d574accc9a56986e2ee48638ce59fc65af1846487f73bb2ef24"
+  },
+  "tessdata/eng.traineddata": {
+    "bytes": 4113088,
+    "sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+    "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/eng.traineddata"
+  },
+  "tessdata/urd.traineddata": {
+    "bytes": 1398718,
+    "sha256": "62e8250ce2a994106e313a82e26a516a39e2cf159d0ce3c5b5008387fd0d555f",
+    "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/urd.traineddata"
+  }
+}
